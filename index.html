@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>video-kit stage</title>
+<style>
+  html, body { margin: 0; }
+  #stage { position: relative; overflow: hidden; }
+  #scene { position: absolute; left: 0; top: 0; }
+  #sub { position: absolute; left: 0; text-align: center; white-space: pre; line-height: 1.38; }
+  #sub span { padding: .12em .5em; }
+</style>
+</head>
+<body>
+<!-- render.mjs 會先注入 window.TIMELINE／STYLE／FRAMES，再載入 engine.js 與 scenes/*.js，最後呼叫 startEngine()。 -->
+<div id="stage">
+  <svg id="scene" xmlns="http://www.w3.org/2000/svg"></svg>
+  <div id="sub"><span></span></div>
+</div>
+</body>
+</html>

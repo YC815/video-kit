@@ -1,0 +1,12 @@
+{
+  "interviewed": false,
+  "_說明": "這份是空白起點，不是預設風格。做完 AGENTS.md 第 1 節的訪談、使用者選定樣張後才填，並把 interviewed 改成 true；之前 render.mjs 不會渲染（--demo 除外）。",
+  "width": 1920,
+  "height": 1080,
+  "colors": { "bg": "#808080", "fg": "#000000", "accent": "#000000", "muted": "#404040" },
+  "fonts": [],
+  "fontFamily": "sans-serif",
+  "sceneFadeIn": 0,
+  "subtitle": { "enabled": true, "size": 44, "weight": 400, "bottom": 70, "color": "#000000", "shadow": "", "box": "", "maxWidth": 0.84 },
+  "notes": ""
+}

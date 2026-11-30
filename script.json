@@ -1,0 +1,13 @@
+{
+  "title": "範例稿（整份換成你的）",
+  "fps": 30,
+  "asr": { "lang": "zh", "prompt": "以下是繁體中文的旁白。" },
+  "words": [],
+  "timing": { "lead": 0.2, "tail": 0.4, "padEnd": 0.6, "target": null, "fill": [], "minTotal": null, "maxTotal": null, "scenes": { "3": { "padEnd": 1.5 } } },
+  "audio": { "music": "", "musicLufs": -22, "duckDb": -11, "targetLufs": -16 },
+  "lines": [
+    { "id": "s01", "scene": "1 範例：動作掛在詞上", "text": "這是範例的第一句，講到方塊的時候，方塊才會出現。" },
+    { "id": "s02", "scene": "2 範例：放一段影片素材", "text": "第二場把一段影片當底圖，素材要先抽成逐格圖。" },
+    { "id": "s03", "scene": "3 範例：收尾", "text": "看懂之後，把這三場和這份稿整個刪掉。" }
+  ]
+}
